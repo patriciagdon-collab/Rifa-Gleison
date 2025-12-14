@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>PIX PREMIADO - OFICIAL</title>
+    
+    <meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbxaYWJCyccIlnBSThL6wrtd6n9AEAQcLhRVpcKaOSQd_mEiJRqQ0Zw75zIStTCWah1aWw/exec">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 50px; }
+        .spinner { border: 4px solid rgba(0,0,0,0.1); border-top-color: #FF4500; border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; margin: 20px auto; }
+        @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+</head>
+<body>
+    <div class="spinner"></div>
+    <h1>Carregando Rifa PIX Premiado...</h1>
+    <p>Se a página não carregar em 3 segundos, <a href="https://script.google.com/macros/s/AKfycbxaYWJCyccIlnBSThL6wrtd6n9AEAQcLhRVpcKaOSQd_mEiJRqQ0Zw75zIStTCWah1aWw/exec">clique aqui para continuar</a>.</p>
+</body>
+</html>
